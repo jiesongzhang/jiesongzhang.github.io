@@ -254,3 +254,17 @@ nav a[aria-current="location"]:after{content:"";height:2px;background:currentCol
  .proof-status dd{margin:0}
  .status-guide ul{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 }
+
+/* A dated link to the exact file served by each release. */
+.first-posted bdi{white-space:nowrap}
+.first-posted{font-variant-numeric:tabular-nums}
+@media(min-width:781px){
+ .first-posted bdi{display:block}
+}
+.posting-record{margin-top:7px}
+.posting-record time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.posting-record[open]{padding-bottom:3px}
+.posting-record p+p{margin-top:.6em}
+.posting-record .posting-links,.posting-record .file-digest{font:450 .925rem/1.6 var(--sans)}
+.posting-record .file-digest{color:var(--muted)}
+.file-digest code{display:block;overflow-wrap:anywhere;color:var(--text);font-size:.95em}
