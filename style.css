@@ -268,3 +268,18 @@ nav a[aria-current="location"]:after{content:"";height:2px;background:currentCol
 .posting-record .posting-links,.posting-record .file-digest{font:450 .925rem/1.6 var(--sans)}
 .posting-record .file-digest{color:var(--muted)}
 .file-digest code{display:block;overflow-wrap:anywhere;color:var(--text);font-size:.95em}
+.posting-record{scroll-margin-top:1.6rem}
+.posting-body{border-left:2px solid #b3cbed;padding:.15rem 0 .25rem 1.1rem}
+.posting-record .posting-body p{font-size:1.025rem}
+.posting-record .posting-body .posting-links,.posting-record .posting-body .file-digest{font-size:.93rem}
+.posting-record .posting-body .posting-links+p{margin-top:1rem}
+.check-copy{margin-top:.8rem;color:var(--muted);font:430 .93rem/1.55 var(--sans)}
+.check-copy button{font-weight:560;margin-right:.5rem}
+.check-copy output:not(:empty){display:block;overflow-wrap:anywhere;margin-top:.4rem;color:var(--text)}
+.check-copy output[data-result="match"]{color:#20644d}
+.check-copy output[data-result="different"]{color:#912e20}
+@media(max-width:610px){
+ .posting-body{padding-left:.8rem}
+ .check-copy span{display:block}
+ .posting-record time{white-space:normal}
+}
