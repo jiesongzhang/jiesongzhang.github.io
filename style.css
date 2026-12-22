@@ -234,3 +234,23 @@ nav a[aria-current="location"]:after{content:"";height:2px;background:currentCol
  header.wrap{height:auto;flex-wrap:wrap;padding:10px 0 0}
  nav{order:3;width:100%;justify-content:space-between;height:44px}
 }
+
+/* Review status travels with the manuscript version. */
+.proof-status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 0;padding:13px 0;border-block:1px solid var(--line);font:480 .95rem/1.45 var(--sans)}
+.proof-status dt{color:var(--ink)}
+.proof-status dd{margin:4px 0 0}
+.progress-mark{display:inline-flex;gap:.5em;align-items:center;color:var(--muted);font:480 .93rem/1.45 var(--sans)}
+.progress-mark span{font-family:"Segoe UI Symbol","Apple Symbols","DejaVu Sans",sans-serif;font-size:1.14em;line-height:1}
+.progress-mark.complete{color:#11644e}
+.progress-mark.partial{color:#885309}
+.progress-mark.not_done{color:#7d4239}
+.status-guide ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 1.7em;padding:0;margin:14px 0 10px}
+.status-guide p+p{margin-top:.55em}
+.status-guide+.policy{margin-top:9px}
+.proof-source{margin:12px 0 24px;color:var(--muted);font:480 .93rem/1.6 var(--sans)}
+@media(max-width:610px){
+ .proof-status{grid-template-columns:1fr;gap:8px}
+ .proof-status div{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+ .proof-status dd{margin:0}
+ .status-guide ul{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+}
