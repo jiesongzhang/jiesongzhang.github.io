@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean projects · Jiesong Zhang</title>
+  <meta name="description" content="Lean 4 libraries and formalizations in dynamics. Browse code snapshots, assumptions and links to the mathematics.">
+  <link rel="icon" type="image/webp" href="calf.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="browse.js" defer></script>
+  <script src="citations.js" defer></script>
+</head>
+<body class="archive lean">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a href="index.html" class="brand mascot" aria-label="Jiesong Zhang, home"><img width="1280" height="1280" src="calf.webp" alt=""></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="papers.html">Papers</a><a href="archive.html">Manuscripts</a><a href="lean.html" aria-current="page">Lean</a></nav>
+  <div class="profiles">
+    <a href="https://github.com/jiesongzhang" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.54 21.84c.56.1.77-.24.77-.54v-2.14c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.25-5.13-5.55 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.98 0 0 .95-.3 3.09 1.15a10.77 10.77 0 0 1 5.63 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.26-5.14 5.54.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <a href="https://orcid.org/0009-0008-6402-9052" aria-label="ORCID"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><g stroke="white"><path d="M7.4 9.2v8.1M10.9 9.2v8.1h2.8a4.05 4.05 0 0 0 0-8.1z"/><circle cx="7.4" cy="6.6" r=".32"/></g></svg><span>ORCID</span></a>
+  </div>
+  <span class="mascot duck" aria-hidden="true"><img width="1067" height="1067" src="duck.webp" alt=""></span>
+</header>
+<main id="main" class="wrap">
+  <h1>Lean projects</h1>
+  <div class="intro">
+    <p>These Lean 4 projects include a library for smooth dynamics and formalizations of individual results. Each entry links to a specific version of the code and explains which mathematical assumptions it uses.</p>
+    <details class="policy"><summary>How to cite the code</summary>
+      <p>Use <strong>Cite</strong> to copy a reference for a specific snapshot, such as <a href="jzl/2612.0001v1/">JZL:2612.0001v1</a>. GitHub links point to fixed commits. For the mathematical result, cite the original paper or manuscript.</p>
+      <p>JZL stands for Jiesong Zhang Lean. The first four digits give the year and month. The last four count entries in this collection for that month. A version suffix such as <strong>v1</strong> identifies a specific revision.</p>
+    </details>
+  </div>
+  <div class="tools" hidden>
+    <div class="filters" role="group" aria-label="Project type"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="library" aria-pressed="false">Libraries</button><button type="button" data-filter="formalization" aria-pressed="false">Formalizations</button></div>
+    <label class="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.2"/><path d="m15.5 15.5 5.8 5.8"/></svg><input autocomplete="off" aria-label="Search Lean projects" type="search" placeholder="Search by title or ID"></label>
+  </div>
+  <p id="status" class="sr" role="status"></p>
+  <div id="empty" hidden><p>No matches found.</p><button type="button">Clear filters</button></div>
+  <div class="records">
+    <article id="smooth-dynamics" data-type="library" data-keywords="lean4-smooth-dynamics mathlib JZL:2612.0001v1" data-previous="JZRA:2612.0002 JZRA:2612.0002v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0001/">JZL:2612.0001</a>
+        <span>22 Dec 2026 · v1</span>
+        Library<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0001/">Smooth dynamics in Lean 4</a></h2>
+        <p>A library of lemmas on Lyapunov splittings, conditional measures, entropy and Hausdorff dimension, developed with OpenAI Codex. The full Ledrappier–Young formula remains outside the library.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/06df4a7bd55d5a9bd1f4a3b83e74c5ed389e5f7f"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 06df4a7</a><a href="jzm/2612.0001/">Related draft</a><a class="toggle-cite" href="jzl/2612.0001/#cite" aria-controls="cite-JZL:2612.0001" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0001" hidden><div class="citation" data-file="JZL-2612.0001v1.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Smooth dynamics in Lean 4. Lean library, Git commit 06df4a7bd55d. Jiesong Zhang Lean, JZL:2612.0001v1 (2026). <a class="ref-url" href="jzl/2612.0001v1/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0001v1,
+  key = {JZL:2612.0001v1},
+  title = {{Smooth dynamics in Lean 4}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0001v1}},
+  year = {2026},
+  month = dec,
+  note = {Lean library, Git commit 06df4a7bd55d}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="invariant-graphs" data-type="formalization" data-keywords="nonuniform non-fractal invariance principle graph dimension partial entropy InvariantGraphs Theorem A JZL:2612.0003v1" data-previous="JZRA:2612.0004 JZRA:2612.0004v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0003/">JZL:2612.0003</a>
+        <span>21 Dec 2026 · v1</span>
+        Partial formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0003/">Hausdorff dimension of invariant graphs</a></h2>
+        <p>The code derives a local dimension formula in a single-rate setting and a Hausdorff dimension bound for invariant graphs under additional geometric assumptions.</p>
+        <div class="actions"><a href="TheoremA-SmoothDynamics-20261221.zip" download><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>Download ZIP</a><a href="jzm/2612.0001/">Related manuscript</a><a class="toggle-cite" href="jzl/2612.0003/#cite" aria-controls="cite-JZL:2612.0003" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0003" hidden><div class="citation" data-file="JZL-2612.0003v1.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization. Jiesong Zhang Lean, JZL:2612.0003v1 (2026). <a class="ref-url" href="jzl/2612.0003v1/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0003v1,
+  key = {JZL:2612.0003v1},
+  title = {{Hausdorff dimension of invariant graphs}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v1}},
+  year = {2026},
+  month = dec,
+  note = {Partial Lean formalization}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="expanding-lean" data-type="formalization" data-keywords="HolomorphicExpanding Lean4 JZL:2612.0002v1" data-previous="JZRA:2612.0003 JZRA:2612.0003v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0002/">JZL:2612.0002</a>
+        <span>18 Dec 2026 · v1</span>
+        Formalization<div class="toolchain">Lean 4.24.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0002/">Lean formalization of Holomorphic expanding maps</a></h2>
+        <p>ChatGPT generated the Lean code from my paper. The formalization proves the rigidity step of Theorem A, taking the Shub–Franks–Gromov classification and the Bochner–Montgomery theorem as hypotheses.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/HolomorphicExpanding/tree/db9f5fb22d42678f9aa23f76ae5a852fafca9ce1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · db9f5fb</a><a href="papers.html#expanding">Original paper</a><a class="toggle-cite" href="jzl/2612.0002/#cite" aria-controls="cite-JZL:2612.0002" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0002" hidden><div class="citation" data-file="JZL-2612.0002v1.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Lean formalization of Holomorphic expanding maps. Lean formalization, Git commit db9f5fb22d42. Jiesong Zhang Lean, JZL:2612.0002v1 (2026). <a class="ref-url" href="jzl/2612.0002v1/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0002v1,
+  key = {JZL:2612.0002v1},
+  title = {{Lean formalization of Holomorphic expanding maps}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0002v1}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization, Git commit db9f5fb22d42}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+  </div>
+</main>
+<footer class="wrap"><a href="index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>
+</body>
+</html>

@@ -1,318 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jiesong Zhang's homepage">
-    <title>Jiesong Zhang's Homepage</title>
-    <style>
-        :root {
-            --text: #222;
-            --muted: #666;
-            --link: #0645ad;
-            --rule: #dddddd;
-        }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jiesong Zhang · 张洁松</title>
+  <meta name="description" content="Jiesong Zhang, postdoctoral researcher in mathematics at KTH in Stockholm. Dynamical systems, rigidity and holomorphic dynamics.">
+  <link rel="icon" type="image/webp" href="calf.webp">
+  <link rel="stylesheet" href="style.css">
 
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            background: #ffffff;
-        }
-
-        body {
-            max-width: 840px;
-            margin: 40px auto;
-            padding: 0 28px;
-            color: var(--text);
-            font-family: Georgia, "Times New Roman", Times, serif;
-            font-size: 18px;
-            line-height: 1.58;
-        }
-
-        a {
-            color: var(--link);
-            text-decoration: underline;
-            text-underline-offset: 2px;
-        }
-
-        a:hover {
-            text-decoration: none;
-        }
-
-        .hero {
-            display: flex;
-            align-items: flex-start;
-            gap: 28px;
-            margin-bottom: 24px;
-        }
-
-        .profile-photo {
-            flex: 0 0 160px;
-            margin: 0;
-        }
-
-        .profile-photo img {
-            display: block;
-            width: 160px;
-            max-width: 100%;
-            height: auto;
-            border-radius: 2px;
-        }
-
-        .profile-photo figcaption {
-            margin-top: 5px;
-            color: var(--muted);
-            font-size: 13px;
-            line-height: 1.35;
-        }
-
-        .site-header {
-            padding-top: 8px;
-        }
-
-        h1 {
-            margin: 0 0 12px;
-            font-size: 32px;
-            line-height: 1.2;
-            font-weight: 600;
-        }
-
-        h2 {
-            margin: 30px 0 8px;
-            font-size: 24px;
-            line-height: 1.25;
-            font-weight: 600;
-        }
-
-        p {
-            margin: 0 0 12px;
-        }
-
-        .email {
-            margin-bottom: 20px;
-        }
-
-        .research-list {
-            margin: 8px 0 0 24px;
-            padding: 0;
-        }
-
-        .research-list li {
-            margin-bottom: 6px;
-            padding-left: 2px;
-        }
-
-        .paper-list {
-            margin: 8px 0 0 24px;
-            padding: 0;
-        }
-
-        .paper-list li {
-            margin-bottom: 15px;
-            padding-left: 2px;
-        }
-
-        .paper-title {
-            font-weight: 500;
-        }
-
-        .paper-meta {
-            margin-top: 2px;
-            color: var(--muted);
-        }
-
-        .status-preprint,
-        .venue {
-            color: var(--text);
-            font-weight: 600;
-        }
-
-        footer {
-            margin-top: 32px;
-            padding-top: 12px;
-            border-top: 1px solid var(--rule);
-            color: var(--muted);
-            font-size: 16px;
-        }
-
-        .hidden-tracker {
-            width: 1px;
-            height: 1px;
-            overflow: hidden;
-            opacity: 0.01;
-        }
-
-        @media (max-width: 620px) {
-            body {
-                margin: 24px auto;
-                padding: 0 22px;
-                font-size: 17px;
-            }
-
-            .hero {
-                flex-direction: column;
-                gap: 16px;
-            }
-
-            .profile-photo {
-                flex: none;
-            }
-
-            .profile-photo img {
-                width: 160px;
-            }
-
-            .site-header {
-                padding-top: 0;
-            }
-
-            h1 {
-                font-size: 28px;
-            }
-
-            h2 {
-                font-size: 22px;
-            }
-        }
-    </style>
 </head>
-<body>
-    <main>
-        <div class="hero">
-            <figure class="profile-photo">
-                <img src="profile.jpg?v=20260930" alt="Portrait of Jiesong Zhang" width="1122" height="1402">
-                <figcaption>
-                    photoed by <a href="https://yifaninlogic.github.io/" target="_blank" rel="noopener noreferrer">Yifan Jia</a>
-                </figcaption>
-            </figure>
+<body class="index">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a href="index.html" class="brand mascot" aria-label="Jiesong Zhang, home"><img width="1280" height="1280" src="calf.webp" alt=""></a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="papers.html">Papers</a><a href="archive.html">Manuscripts</a><a href="lean.html">Lean</a></nav>
+  <div class="profiles">
+    <a href="https://github.com/jiesongzhang" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.54 21.84c.56.1.77-.24.77-.54v-2.14c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.25-5.13-5.55 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.98 0 0 .95-.3 3.09 1.15a10.77 10.77 0 0 1 5.63 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.26-5.14 5.54.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <a href="https://orcid.org/0009-0008-6402-9052" aria-label="ORCID"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><g stroke="white"><path d="M7.4 9.2v8.1M10.9 9.2v8.1h2.8a4.05 4.05 0 0 0 0-8.1z"/><circle cx="7.4" cy="6.6" r=".32"/></g></svg><span>ORCID</span></a>
+  </div>
+  <span class="mascot duck" aria-hidden="true"><img width="1067" height="1067" src="duck.webp" alt=""></span>
+</header>
+<main id="main" class="wrap">
 
-            <header class="site-header">
-                <h1>Jiesong Zhang（张洁松）</h1>
-                <p class="email">Email: <a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></p>
-            </header>
-        </div>
-
-        <section>
-            <h2>About me</h2>
-            <p>
-                I received my B.Sc. from Shandong University in 2020 and my Ph.D. from Peking University in 2025,
-                under the supervision of
-                <a href="https://www.math.pku.edu.cn/teachers/gansb/" target="_blank" rel="noopener noreferrer">Shaobo Gan</a>
-                and
-                <a href="https://sites.google.com/view/dishengxu/homepage" target="_blank" rel="noopener noreferrer">Disheng Xu</a>.
-                I am currently a postdoctoral researcher at KTH, supervised by
-                <a href="https://www.kth.se/profile/ddam" target="_blank" rel="noopener noreferrer">Danijela Damjanovic</a>.
-            </p>
-        </section>
-
-        <section>
-            <h2>Research Interests</h2>
-            <p><strong>Dynamical systems and geometry</strong>, especially:</p>
-            <ul class="research-list">
-                <li>Rigidity and classification of hyperbolic and partially hyperbolic systems;</li>
-                <li>Geometry and regularity of invariant distributions and foliations;</li>
-                <li>Holomorphic dynamics on complex manifolds.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Papers</h2>
-            <ul class="paper-list">
-                <li>
-                    <span class="paper-title">On the stability of rank-one factors for Anosov ℤ<sup>k</sup>-actions.</span>
-                    With Danijela Damjanovic.
-                    <a href="https://arxiv.org/abs/2610.33228" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="status-preprint">Preprint.</span></div>
-                </li>
-
-                <li>
-                    <span class="paper-title">Holomorphic expanding maps.</span>
-                    <a href="https://arxiv.org/abs/2610.01525" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="status-preprint">Preprint.</span></div>
-                </li>
-
-                <li>
-                    <span class="paper-title">Codimension-one holomorphic Anosov diffeomorphisms.</span>
-                    <a href="https://arxiv.org/abs/2609.37695" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="status-preprint">Preprint.</span></div>
-                </li>
-
-                <li>
-                    <span class="paper-title">Invariant complex structures for affine automorphisms: a cocycle viewpoint.</span>
-                    <a href="https://arxiv.org/abs/2606.17794" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="status-preprint">Preprint.</span></div>
-                </li>
-
-                <li>
-                    <span class="paper-title">Extremal distributions of partially hyperbolic systems: the Lipschitz threshold.</span>
-                    With Martin Leguil and Disheng Xu.
-                    <a href="https://arxiv.org/abs/2604.01100" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="status-preprint">Preprint.</span></div>
-                </li>
-
-                <li>
-                    <span class="paper-title">Invariant distributions of partially hyperbolic systems: fractal graphs, excessive regularity, and rigidity.</span>
-                    With Disheng Xu.
-                    <a href="https://arxiv.org/abs/2411.19665" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta">Accepted for publication in <span class="venue"><em>Communications in Mathematical Physics</em></span>.</div>
-                </li>
-
-                <li>
-                    <span class="paper-title">On holomorphic partially hyperbolic systems.</span>
-                    With Disheng Xu.
-                    <a href="https://arxiv.org/abs/2401.04310" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="venue"><em>Journal of the European Mathematical Society</em></span>, published online first, 2025.</div>
-                </li>
-
-                <li>
-                    <span class="paper-title">On the global product structure for uniformly quasiconformal Anosov diffeomorphisms.</span>
-                    <a href="https://arxiv.org/abs/2311.00251" target="_blank" rel="noopener noreferrer">arXiv</a>
-                    <div class="paper-meta"><span class="venue"><em>Discrete and Continuous Dynamical Systems</em></span>, 45(2): 548&ndash;556, 2025.</div>
-                </li>
-            </ul>
-        </section>
-    </main>
-
-    <footer>
-        Last updated: October 2026
-        &middot; <a href="https://www.visitordots.com/" style="font-size: 11px; color: var(--muted);">VisitorDots</a>
-    </footer>
-
-    <img
-        id="visitordots-tracker"
-        src="https://map.visitordots.com/vmap/94670166802813.png"
-        width="1"
-        height="1"
-        alt=""
-        aria-hidden="true"
-        loading="eager"
-        style="position: absolute; width: 1px; height: 1px; opacity: 0; border: 0; pointer-events: none;"
-    >
-
-    <a href="https://info.flagcounter.com/kB94"
-       tabindex="-1"
-       aria-hidden="true"
-       style="position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none;">
-        <img
-            id="flagcounter-tracker"
-            src="https://s05.flagcounter.com/count2/kB94/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_24/viewers_0/labels_0/pageviews_0/flags_0/percent_0/"
-            width="1"
-            height="1"
-            alt="Flag Counter"
-            loading="eager"
-            style="display: block; width: 1px; height: 1px; border: 0;"
-        >
-    </a>
-
-    <div class="hidden-tracker" aria-hidden="true">
-        <script type="text/javascript" id="clustrmaps"
-            src="//clustrmaps.com/map_v2.js?d=Df5VRgo-Z6g-mCkzirSj2Jxc2T5K06ftupcq4BFrL1o&amp;cl=ffffff&amp;w=a">
-        </script>
+  <div class="profile">
+    <div class="identity">
+      <h1>Jiesong Zhang <span lang="zh-Hans">张洁松</span></h1>
+      <p class="role">Postdoctoral researcher in mathematics</p>
+      <p class="affiliation"><a href="https://www.kth.se/profile/jiesongz?l=en">KTH Royal Institute of Technology</a>, Stockholm</p>
+      <a class="email" href="mailto:jiesongz@kth.se"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="2.25" y="4.5" width="19.5" height="15" rx="2.2"/><path d="m3 6 8 6.2q1 .8 2 0L21 6"/></svg>jiesongz@kth.se</a>
     </div>
-    <!-- Cloudflare Web Analytics -->
-    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "87e7a46445ec40fca048815e222967ec"}'></script>
-    <!-- End Cloudflare Web Analytics -->
+    <figure>
+      <img class="portrait" src="profile.jpg" alt="Jiesong Zhang" width="1122" height="1402" fetchpriority="high">
+      <figcaption>Photo by <a href="https://yifaninlogic.github.io/">Yifan Jia</a></figcaption>
+    </figure>
+    <div class="bio">
+      <p>I work with <a href="https://www.kth.se/profile/ddam">Danijela Damjanović</a> at KTH. I received my Ph.D. from Peking University in 2025 under the supervision of <a href="https://www.math.pku.edu.cn/teachers/gansb/">Shaobo Gan</a> and <a href="https://sites.google.com/view/dishengxu/homepage">Disheng Xu</a>, and my B.Sc. from Shandong University in 2020.</p>
+      <h2>Research interests</h2>
+      <ul>
+        <li>Rigidity and classification of hyperbolic and partially hyperbolic systems</li>
+        <li>Geometry and regularity of invariant distributions and foliations</li>
+        <li>Holomorphic dynamics on complex manifolds</li>
+      </ul>
+      <div class="mobile-links"><a href="https://github.com/jiesongzhang">GitHub</a><a href="https://orcid.org/0009-0008-6402-9052">ORCID</a></div>
+    </div>
+  </div>
+</main>
 </body>
 </html>
