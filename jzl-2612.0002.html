@@ -8,7 +8,7 @@ permalink: /jzl/2612.0002/
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JZL:2612.0002 · Lean formalization of Holomorphic expanding maps</title>
-  <meta name="description" content="ChatGPT generated the Lean code from my paper. The formalization proves the rigidity step of Theorem A, taking the Shub–Franks–Gromov classification and the Bochner–Montgomery theorem as hypotheses.">
+  <meta name="description" content="Lean proves Theorem A in every complex dimension, including the construction of the affine model and the biholomorphic conjugacy. The examples in Section 3 are outside the formalization.">
   <link rel="icon" type="image/webp" href="../../calf.webp">
   <link rel="stylesheet" href="../../style.css">
   <script src="../../citations.js" defer></script>
@@ -27,32 +27,34 @@ permalink: /jzl/2612.0002/
 </header>
 <main class="wrap" id="main">
   <div class="reading">
-    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0002v1</span></div>
+    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0002v2</span></div>
     <h1>Lean formalization of Holomorphic expanding maps</h1>
-    <p class="version-meta">Lean formalization · Lean 4.24.0 · Code snapshot from 18 Dec 2026</p>
-    <div class="actions"><a href="https://github.com/jiesongzhang/HolomorphicExpanding/tree/db9f5fb22d42678f9aa23f76ae5a852fafca9ce1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · db9f5fb</a><a href="../../papers.html#expanding">Original paper</a></div>
-    <h2>About the code</h2>
-    <p>ChatGPT generated the Lean code from my paper. The formalization proves the rigidity step of Theorem A, taking the Shub–Franks–Gromov classification and the Bochner–Montgomery theorem as hypotheses.</p>
-
-    <h2>Formalization scope</h2><p>The mathematical argument is due to Jiesong Zhang. The Lean 4.24.0 development derives the affine classification from two explicit inputs. The repository includes a build procedure and an audit of the axioms used.</p>
-    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0002v1.bib">
+    <p class="version-meta">Lean formalization · Lean 4.36.0 · Code snapshot from 22 Dec 2026</p>
+    <div class="actions"><a href="https://github.com/jiesongzhang/HolomorphicExpanding/tree/0f797b2ce79a61272963283ae1ac66fbbbf4204f"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 0f797b2</a><a href="../../papers.html#expanding">Original paper</a><a href="https://github.com/jiesongzhang/HolomorphicExpanding/actions/runs/51031910488">Build and audit</a><a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/README.zh.md" lang="zh-Hans">中文说明</a></div>
+    <h2>Theorem A</h2>
+    <p>Every holomorphic expanding map on a compact connected complex manifold is biholomorphically conjugate to an affine expanding endomorphism of a complex infra-nilmanifold. The <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding.lean#L61">main theorem</a> covers every complex dimension. The <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding.lean#L66">direct formulation</a> starts with the given map and its expansion and holomorphicity hypotheses.</p>
+    <h2>What changed since v1</h2>
+    <p>The proof now constructs the <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding/Malcev.lean">Mal’cev completion</a>, the <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding/MalcevAction.lean">affine action</a> and the <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding/ShubConjugacy.lean">topological conjugacy</a>. A separate <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/HolomorphicExpanding/OrbitRegularity.lean">orbit regularity argument</a> supplies the regularity needed for complex rigidity. The examples in Section 3 remain outside this project.</p>
+    <h2>Verification</h2>
+    <p>The <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/verification.txt">verification log</a> lists the axiom dependencies for the main theorem and intermediate results. The <a href="https://github.com/jiesongzhang/HolomorphicExpanding/blob/0f797b2ce79a61272963283ae1ac66fbbbf4204f/README.md#sources-and-attribution">source notes</a> credit the imported proofs and describe the role of ChatGPT in formalizing Jiesong Zhang’s paper.</p>
+    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0002v2.bib">
       <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Lean formalization of Holomorphic expanding maps. Lean formalization, Git commit db9f5fb22d42. Jiesong Zhang Lean, JZL:2612.0002v1 (2026). <a class="ref-url" href="../../jzl/2612.0002v1/">Version link</a></p>
+      <p class="prose">Lean formalization of Holomorphic expanding maps. Lean formalization, Git commit 0f797b2ce79a. Jiesong Zhang Lean, JZL:2612.0002v2 (2026). <a class="ref-url" href="../../jzl/2612.0002v2/">Version link</a></p>
       <details class="bibtex">
         <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0002v1,
-  key = {JZL:2612.0002v1},
+        <pre>@misc{JZL:2612.0002v2,
+  key = {JZL:2612.0002v2},
   title = {{Lean formalization of Holomorphic expanding maps}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0002v1}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0002v2}},
   year = {2026},
   month = dec,
-  note = {Lean formalization, Git commit db9f5fb22d42}
+  note = {Lean formalization, Git commit 0f797b2ce79a}
 }</pre>
         <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
       </details>
       <span class="copy-state" role="status"></span>
     </div></section>
-    <div class="revision"><a href="../../jzl/2612.0002/">Latest version</a> · <a href="../../jzl/2612.0002v1/">v1</a></div>
+    <div class="revision"><a href="../../jzl/2612.0002/">Latest version</a> · <a href="../../jzl/2612.0002v1/">v1</a> · <a href="../../jzl/2612.0002v2/">v2</a></div>
   </div>
 </main>
 <footer class="wrap"><a href="../../index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>

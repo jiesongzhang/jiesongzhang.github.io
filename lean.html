@@ -24,9 +24,9 @@
 <main id="main" class="wrap">
   <h1>Lean projects</h1>
   <div class="intro">
-    <p>These Lean 4 projects include a library for smooth dynamics and formalizations of individual results. Each entry links to a specific version of the code and explains which mathematical assumptions it uses.</p>
+    <p>Start with the <a href="#smooth-dynamics">smooth dynamics library</a> for reusable lemmas. Each formalization links to its theorem statements, assumptions and verification records. All five snapshots use Lean 4.36.0.</p>
     <details class="policy"><summary>How to cite the code</summary>
-      <p>Use <strong>Cite</strong> to copy a reference for a specific snapshot, such as <a href="jzl/2612.0001v1/">JZL:2612.0001v1</a>. GitHub links point to fixed commits. For the mathematical result, cite the original paper or manuscript.</p>
+      <p>Use <strong>Cite</strong> to copy a reference for a specific snapshot, such as <a href="jzl/2612.0001v1/">JZL:2612.0001v1</a>. Each code snapshot points to a fixed Git commit. For the mathematical result, cite the original paper or manuscript.</p>
       <p>JZL stands for Jiesong Zhang Lean. The first four digits give the year and month. The last four count entries in this collection for that month. A version suffix such as <strong>v1</strong> identifies a specific revision.</p>
     </details>
   </div>
@@ -37,6 +37,122 @@
   <p id="status" class="sr" role="status"></p>
   <div id="empty" hidden><p>No matches found.</p><button type="button">Clear filters</button></div>
   <div class="records">
+    <article id="smooth-dynamics" data-type="library" data-keywords="mathlib SmoothDynamicsErgodic Lyapunov Oseledets Riemannian Volume Jacobian distortion finite observations recovery conditional measures lean4-smooth-dynamics Lean4 JZL:2612.0001v2 JZL:2612.0001v1" data-previous="JZRA:2612.0002 JZRA:2612.0002v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0001/">JZL:2612.0001</a>
+        <span>27 Dec 2026 · v2</span>
+        Library<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0001/">Smooth dynamics in Lean 4</a></h2>
+        <p>A shared library for geometry, hyperbolicity, conditional measures, dimension and graph estimates. The optional ergodic theory modules cover tangent splittings, entropy and recovery from finite observations.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/d9c25e78fce77e5dd8e7121a6d228650acdd40dc"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · d9c25e7</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/d9c25e78fce77e5dd8e7121a6d228650acdd40dc/extensions/README.md">Project index</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/actions/runs/52071919480">Core CI</a><a class="toggle-cite" href="jzl/2612.0001/#cite" aria-controls="cite-JZL:2612.0001" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0001" hidden><div class="citation" data-file="JZL-2612.0001v2.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Smooth dynamics in Lean 4. Lean library, Git commit d9c25e78fce7. Jiesong Zhang Lean, JZL:2612.0001v2 (2026). <a class="ref-url" href="jzl/2612.0001v2/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0001v2,
+  key = {JZL:2612.0001v2},
+  title = {{Smooth dynamics in Lean 4}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0001v2}},
+  year = {2026},
+  month = dec,
+  note = {Lean library, Git commit d9c25e78fce7}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="ledrappier-young" data-type="formalization" data-keywords="LY LedrappierYoung metric formula conditional dimensions KS entropy Lyapunov exponents PaperLib zero neutral ergodic decomposition lean4-ledrappier-young Lean4 JZL:2612.0005v1" data-previous="">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0005/">JZL:2612.0005</a>
+        <span>27 Dec 2026 · v1</span>
+        Formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0005/">The Ledrappier–Young entropy and dimension formulas</a></h2>
+        <p>The metric formulation covers all Lyapunov spectra in every finite dimension. Lean proves the entropy and conditional dimension formulas in both time directions, then integrates the entropy sums over ergodic components.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/tree/72619252da451a6f45ab6812d570405f1316c4f1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 7261925</a><a href="https://doi.org/10.2307/1971330">Original paper</a><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/actions/runs/52070907696">Build and audit</a><a class="toggle-cite" href="jzl/2612.0005/#cite" aria-controls="cite-JZL:2612.0005" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0005" hidden><div class="citation" data-file="JZL-2612.0005v1.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">The Ledrappier–Young entropy and dimension formulas. Lean formalization of the metric version, Git commit 72619252da45. Jiesong Zhang Lean, JZL:2612.0005v1 (2026). <a class="ref-url" href="jzl/2612.0005v1/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0005v1,
+  key = {JZL:2612.0005v1},
+  title = {{The Ledrappier–Young entropy and dimension formulas}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0005v1}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization of the metric version, Git commit 72619252da45}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="expanding-lean" data-type="formalization" data-keywords="Theorem A Malcev Shub Franks Gromov Bochner Montgomery holomorphic expanding maps complex infra-nilmanifold 2610.01525 HolomorphicExpanding Lean4 JZL:2612.0002v2 JZL:2612.0002v1" data-previous="JZRA:2612.0003 JZRA:2612.0003v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0002/">JZL:2612.0002</a>
+        <span>22 Dec 2026 · v2</span>
+        Formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0002/">Lean formalization of Holomorphic expanding maps</a></h2>
+        <p>Lean proves Theorem A in every complex dimension, including the construction of the affine model and the biholomorphic conjugacy. The examples in Section 3 are outside the formalization.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/HolomorphicExpanding/tree/0f797b2ce79a61272963283ae1ac66fbbbf4204f"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 0f797b2</a><a href="papers.html#expanding">Original paper</a><a href="https://github.com/jiesongzhang/HolomorphicExpanding/actions/runs/51031910488">Build and audit</a><a class="toggle-cite" href="jzl/2612.0002/#cite" aria-controls="cite-JZL:2612.0002" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0002" hidden><div class="citation" data-file="JZL-2612.0002v2.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Lean formalization of Holomorphic expanding maps. Lean formalization, Git commit 0f797b2ce79a. Jiesong Zhang Lean, JZL:2612.0002v2 (2026). <a class="ref-url" href="jzl/2612.0002v2/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0002v2,
+  key = {JZL:2612.0002v2},
+  title = {{Lean formalization of Holomorphic expanding maps}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0002v2}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization, Git commit 0f797b2ce79a}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="invariant-graphs" data-type="formalization" data-keywords="NNIP nonuniform non-fractal nonfractal invariance principle partial entropy InvariantGraphs Theorem A Theorem B Theorem C Theorem D PesinBridge JZM:2612.0001v2 lean4-smooth-dynamics Lean4 JZL:2612.0003v2 JZL:2612.0003v1" data-previous="JZRA:2612.0004 JZRA:2612.0004v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0003/">JZL:2612.0003</a>
+        <span>23 Dec 2026 · v2</span>
+        Partial formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0003/">Hausdorff dimension of invariant graphs</a></h2>
+        <p>Theorems A and C cover fast-leaf saturation, dimension gain and oscillation for invariant graphs on connected manifolds. The results for B and D require additional geometric hypotheses.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 8c8a9c7</a><a href="jzm/2612.0001v2/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/verification">Pesin logs</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/verification/check.txt">Flag checks</a><a class="toggle-cite" href="jzl/2612.0003/#cite" aria-controls="cite-JZL:2612.0003" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0003" hidden><div class="citation" data-file="JZL-2612.0003v2.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization, Git commit 8c8a9c7b2d47. Jiesong Zhang Lean, JZL:2612.0003v2 (2026). <a class="ref-url" href="jzl/2612.0003v2/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0003v2,
+  key = {JZL:2612.0003v2},
+  title = {{Hausdorff dimension of invariant graphs}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v2}},
+  year = {2026},
+  month = dec,
+  note = {Partial Lean formalization, Git commit 8c8a9c7b2d47}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
     <article id="anosov-mixing" data-type="formalization" data-keywords="Anosov topological transitivity one-sided stable spectrum nilpotent Lie algebra lean4-anosov-transitivity JZL:2612.0004v1 JZM:2612.0003v1" data-previous="">
       <div class="meta">
         <a class="number" href="jzl/2612.0004/">JZL:2612.0004</a>
@@ -46,7 +162,7 @@
       <div class="entry">
         <h2><a href="jzl/2612.0004/">Mixing and rigidity under subexponential distortion</a></h2>
         <p>Lean proves mixing from the distortion limit and explicit leaf geometry. It also verifies steps in the polynomial product estimate and the proof that the model Lie algebra is abelian.</p>
-        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/tree/4de9d8162afdd1616d2e226c622e1b202b0dbaa5"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 4de9d81</a><a href="jzm/2612.0003v1/">Manuscript</a><a class="toggle-cite" href="jzl/2612.0004/#cite" aria-controls="cite-JZL:2612.0004" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/tree/4de9d8162afdd1616d2e226c622e1b202b0dbaa5"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 4de9d81</a><a href="jzm/2612.0003v1/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/actions/runs/52069995022">Build and audit</a><a class="toggle-cite" href="jzl/2612.0004/#cite" aria-controls="cite-JZL:2612.0004" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
         <div id="cite-JZL:2612.0004" hidden><div class="citation" data-file="JZL-2612.0004v1.bib">
       <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
       <p class="prose">Mixing and rigidity under subexponential distortion. Partial Lean formalization, Git commit 4de9d8162afd. Jiesong Zhang Lean, JZL:2612.0004v1 (2026). <a class="ref-url" href="jzl/2612.0004v1/">Version link</a></p>
@@ -59,93 +175,6 @@
   year = {2026},
   month = dec,
   note = {Partial Lean formalization, Git commit 4de9d8162afd}
-}</pre>
-        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
-      </details>
-      <span class="copy-state" role="status"></span>
-    </div></div>
-      </div>
-    </article>
-    <article id="smooth-dynamics" data-type="library" data-keywords="lean4-smooth-dynamics mathlib JZL:2612.0001v1" data-previous="JZRA:2612.0002 JZRA:2612.0002v1">
-      <div class="meta">
-        <a class="number" href="jzl/2612.0001/">JZL:2612.0001</a>
-        <span>22 Dec 2026 · v1</span>
-        Library<div class="toolchain">Lean 4.36.0</div>
-      </div>
-      <div class="entry">
-        <h2><a href="jzl/2612.0001/">Smooth dynamics in Lean 4</a></h2>
-        <p>A library of lemmas on Lyapunov splittings, conditional measures, entropy and Hausdorff dimension, developed with OpenAI Codex. The full Ledrappier–Young formula remains outside the library.</p>
-        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/06df4a7bd55d5a9bd1f4a3b83e74c5ed389e5f7f"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 06df4a7</a><a href="jzm/2612.0001/">Related draft</a><a class="toggle-cite" href="jzl/2612.0001/#cite" aria-controls="cite-JZL:2612.0001" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
-        <div id="cite-JZL:2612.0001" hidden><div class="citation" data-file="JZL-2612.0001v1.bib">
-      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Smooth dynamics in Lean 4. Lean library, Git commit 06df4a7bd55d. Jiesong Zhang Lean, JZL:2612.0001v1 (2026). <a class="ref-url" href="jzl/2612.0001v1/">Version link</a></p>
-      <details class="bibtex">
-        <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0001v1,
-  key = {JZL:2612.0001v1},
-  title = {{Smooth dynamics in Lean 4}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0001v1}},
-  year = {2026},
-  month = dec,
-  note = {Lean library, Git commit 06df4a7bd55d}
-}</pre>
-        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
-      </details>
-      <span class="copy-state" role="status"></span>
-    </div></div>
-      </div>
-    </article>
-    <article id="invariant-graphs" data-type="formalization" data-keywords="nonuniform non-fractal invariance principle graph dimension partial entropy InvariantGraphs Theorem A JZL:2612.0003v1" data-previous="JZRA:2612.0004 JZRA:2612.0004v1">
-      <div class="meta">
-        <a class="number" href="jzl/2612.0003/">JZL:2612.0003</a>
-        <span>21 Dec 2026 · v1</span>
-        Partial formalization<div class="toolchain">Lean 4.36.0</div>
-      </div>
-      <div class="entry">
-        <h2><a href="jzl/2612.0003/">Hausdorff dimension of invariant graphs</a></h2>
-        <p>The code derives a local dimension formula in a single-rate setting and a Hausdorff dimension bound for invariant graphs under additional geometric assumptions.</p>
-        <div class="actions"><a href="TheoremA-SmoothDynamics-20261221.zip" download><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>Download ZIP</a><a href="jzm/2612.0001/">Related manuscript</a><a class="toggle-cite" href="jzl/2612.0003/#cite" aria-controls="cite-JZL:2612.0003" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
-        <div id="cite-JZL:2612.0003" hidden><div class="citation" data-file="JZL-2612.0003v1.bib">
-      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization. Jiesong Zhang Lean, JZL:2612.0003v1 (2026). <a class="ref-url" href="jzl/2612.0003v1/">Version link</a></p>
-      <details class="bibtex">
-        <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0003v1,
-  key = {JZL:2612.0003v1},
-  title = {{Hausdorff dimension of invariant graphs}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v1}},
-  year = {2026},
-  month = dec,
-  note = {Partial Lean formalization}
-}</pre>
-        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
-      </details>
-      <span class="copy-state" role="status"></span>
-    </div></div>
-      </div>
-    </article>
-    <article id="expanding-lean" data-type="formalization" data-keywords="HolomorphicExpanding Lean4 JZL:2612.0002v1" data-previous="JZRA:2612.0003 JZRA:2612.0003v1">
-      <div class="meta">
-        <a class="number" href="jzl/2612.0002/">JZL:2612.0002</a>
-        <span>18 Dec 2026 · v1</span>
-        Formalization<div class="toolchain">Lean 4.24.0</div>
-      </div>
-      <div class="entry">
-        <h2><a href="jzl/2612.0002/">Lean formalization of Holomorphic expanding maps</a></h2>
-        <p>ChatGPT generated the Lean code from my paper. The formalization proves the rigidity step of Theorem A, taking the Shub–Franks–Gromov classification and the Bochner–Montgomery theorem as hypotheses.</p>
-        <div class="actions"><a href="https://github.com/jiesongzhang/HolomorphicExpanding/tree/db9f5fb22d42678f9aa23f76ae5a852fafca9ce1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · db9f5fb</a><a href="papers.html#expanding">Original paper</a><a class="toggle-cite" href="jzl/2612.0002/#cite" aria-controls="cite-JZL:2612.0002" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
-        <div id="cite-JZL:2612.0002" hidden><div class="citation" data-file="JZL-2612.0002v1.bib">
-      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Lean formalization of Holomorphic expanding maps. Lean formalization, Git commit db9f5fb22d42. Jiesong Zhang Lean, JZL:2612.0002v1 (2026). <a class="ref-url" href="jzl/2612.0002v1/">Version link</a></p>
-      <details class="bibtex">
-        <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0002v1,
-  key = {JZL:2612.0002v1},
-  title = {{Lean formalization of Holomorphic expanding maps}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0002v1}},
-  year = {2026},
-  month = dec,
-  note = {Lean formalization, Git commit db9f5fb22d42}
 }</pre>
         <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
       </details>
