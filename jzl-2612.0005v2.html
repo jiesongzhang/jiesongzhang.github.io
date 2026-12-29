@@ -1,0 +1,69 @@
+---
+layout: null
+permalink: /jzl/2612.0005v2/
+---
+{% raw %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JZL:2612.0005v2 · The Ledrappier–Young entropy and dimension formulas</title>
+  <meta name="description" content="Lean proofs of the Ledrappier–Young entropy–dimension formula for ergodic measures and the unstable absolute continuity criterion, with a comparison to the 1985 papers.">
+  <link rel="icon" type="image/webp" href="../../calf.webp">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../citations.js" defer></script>
+  <link rel="canonical" href="../../jzl/2612.0005v2/">
+</head>
+<body class="archive lean detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a href="../../index.html" class="brand mascot" aria-label="Jiesong Zhang, home"><img width="1280" height="1280" src="../../calf.webp" alt=""></a>
+  <nav aria-label="Main"><a href="../../index.html">Home</a><a href="../../papers.html">Papers</a><a href="../../archive.html">Manuscripts</a><a href="../../lean.html" aria-current="location">Lean</a></nav>
+  <div class="profiles">
+    <a href="https://github.com/jiesongzhang" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.54 21.84c.56.1.77-.24.77-.54v-2.14c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.25-5.13-5.55 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.98 0 0 .95-.3 3.09 1.15a10.77 10.77 0 0 1 5.63 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.26-5.14 5.54.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <a href="https://orcid.org/0009-0008-6402-9052" aria-label="ORCID"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><g stroke="white"><path d="M7.4 9.2v8.1M10.9 9.2v8.1h2.8a4.05 4.05 0 0 0 0-8.1z"/><circle cx="7.4" cy="6.6" r=".32"/></g></svg><span>ORCID</span></a>
+  </div>
+  <span class="mascot duck" aria-hidden="true"><img width="1067" height="1067" src="../../duck.webp" alt=""></span>
+</header>
+<main class="wrap" id="main">
+  <div class="reading">
+    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0005v2</span></div>
+    <h1>The Ledrappier–Young entropy and dimension formulas</h1>
+    <p class="version-meta">Lean formalization of entropy, dimension and unstable absolute continuity · Lean 4.36.0 · Code snapshot from 29 Dec 2026</p>
+    <div class="actions"><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/tree/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · cc4dc6f</a><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/SEMANTICS.md">Statement review</a><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/actions/runs/52531726467">Build and audit</a></div>
+    <h2>What changed in v2</h2>
+    <p>For a C² diffeomorphism of a compact connected Riemannian manifold without boundary, the new proofs construct C¹ disks tangent to the successive unstable subspaces. They identify leafwise null sets in disk coordinates and prove an entropy equality criterion. The results allow zero exponents in any finite dimension.</p>
+    <h2>Entropy and dimension</h2>
+    <p>For an ergodic probability, let χ<sub>i</sub> be the distinct positive exponents in decreasing order. Write h<sub>i</sub> for partial entropy and δ<sub>i</sub> for the exact dimension of the conditional measures on the corresponding strong unstable leaves. Set h<sub>0</sub> = δ<sub>0</sub> = 0. The <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/RiemannianFormula.lean#L51">flag identities</a> give</p>
+    <p><strong>h<sub>i</sub> − h<sub>i−1</sub> = χ<sub>i</sub>(δ<sub>i</sub> − δ<sub>i−1</sub>).</strong></p>
+    <p>The last partial entropy equals Kolmogorov–Sinai entropy. The <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/VolumeFormula.lean#L81">ergodic theorem</a> applies in both time directions. At each positive level, full conditional dimension is equivalent to absolute continuity in leaf coordinates.</p>
+    <h2>Pesin’s entropy formula</h2>
+    <p>At each positive level of an ergodic spectrum, Lean constructs an <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/PlaqueSubordinate.lean#L94">increasing partition</a> whose typical atom lies wholly in the leaf and contains an open plaque neighbourhood. At the last positive level, <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/PlaqueSubordinate.lean#L119">equality in the entropy bound</a> is equivalent to absolute continuity for every partition satisfying this plaque condition.</p>
+    <p>For an arbitrary invariant probability, the <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/PesinFormula.lean#L26">global criterion</a> tests conditional laws of the original measure. For the global partition, the proof checks neighbourhoods relative to sets of full measure on components with positive exponents. The <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/ComponentFormula.lean#L47">integrated dimension formula</a> proves integrability of the weighted sum. Part II, Theorem C, also requires measurability of each dimension increment across components. This step remains to be formalized.</p>
+    <h2>Comparison with the papers</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/SEMANTICS.md">statement review</a> compares the definitions with Ledrappier and Young, <em>The metric entropy of diffeomorphisms</em>, <a href="https://doi.org/10.2307/1971328">Part I</a> and <a href="https://doi.org/10.2307/1971329">Part II</a> (1985). Lean uses one-step conditional entropy and small ambient balls, with <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/LedrappierYoung/PlaqueCoordinates.lean#L95">dimension transfer to plaque coordinates</a>. The comparison with intrinsic leaf distances and the Bowen-ball limits of §7.2 is incomplete.</p>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/actions/runs/52531726467">Lean build</a> checks commit <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/tree/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a">cc4dc6f</a>. Its <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/test/Axioms.lean">axiom audit</a> covers 4,231 declarations across 432 modules. The ergodic decomposition uses <a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/Vendor/README.md">pinned PaperLib sources</a>.</p>
+    <p class="caution">The Lean proofs and documentation were developed with AI assistance. The statement review is a self-assessment of the formal claims.</p>
+    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0005v2.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">The Ledrappier–Young entropy and dimension formulas. Lean formalization of entropy, dimension and unstable absolute continuity, Git commit cc4dc6fc7026. Jiesong Zhang Lean, JZL:2612.0005v2 (2026). <a class="ref-url" href="../../jzl/2612.0005v2/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0005v2,
+  key = {JZL:2612.0005v2},
+  title = {{The Ledrappier–Young entropy and dimension formulas}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0005v2}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization of entropy, dimension and unstable absolute continuity, Git commit cc4dc6fc7026}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></section>
+    <div class="revision"><a href="../../jzl/2612.0005/">Latest version</a> · <a href="../../jzl/2612.0005v1/">v1</a> · <a href="../../jzl/2612.0005v2/">v2</a></div>
+  </div>
+</main>
+<footer class="wrap"><a href="../../index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>
+</body>
+</html>{% endraw %}
