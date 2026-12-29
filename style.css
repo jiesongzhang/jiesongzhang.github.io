@@ -195,6 +195,7 @@ nav a[aria-current="location"]:after{content:"";height:2px;background:currentCol
 .record-id,.revision,.version-meta{color:var(--muted)}
 .reading h1{font-size:clamp(2rem,4.2vw,2.85rem);margin:15px 0;line-height:1.15;hyphens:none;text-wrap:balance}
 .reading h2{font-size:1.5rem;margin:1.35em 0 .42em;letter-spacing:-.015em}
+.reading>p+p:not(.proof-source,.caution){margin-top:.7em}
 .reading .actions{padding-bottom:23px;border-bottom:1px solid var(--line)}
 .reading .caution{font-size:1.03rem;color:var(--muted);margin:1.2rem 0}
 #cite{scroll-margin:25px}

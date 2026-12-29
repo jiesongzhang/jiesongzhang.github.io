@@ -8,7 +8,7 @@ permalink: /jzl/2612.0003/
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JZL:2612.0003 · Hausdorff dimension of invariant graphs</title>
-  <meta name="description" content="Theorems A and C cover fast-leaf saturation, dimension gain and oscillation for invariant graphs on connected manifolds. The results for B and D require additional geometric hypotheses.">
+  <meta name="description" content="Theorems A and C relate entropy loss to the geometry of invariant graphs. Theorem B now gives pointwise bounds on relative dimension. For Theorem D, the proof constructs both families of strong arcs and still assumes local surfaces.">
   <link rel="icon" type="image/webp" href="../../calf.webp">
   <link rel="stylesheet" href="../../style.css">
   <script src="../../citations.js" defer></script>
@@ -27,36 +27,41 @@ permalink: /jzl/2612.0003/
 </header>
 <main class="wrap" id="main">
   <div class="reading">
-    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0003v2</span></div>
+    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0003v3</span></div>
     <h1>Hausdorff dimension of invariant graphs</h1>
-    <p class="version-meta">Partial Lean formalization · Lean 4.36.0 · Code snapshot from 23 Dec 2026</p>
-    <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 8c8a9c7</a><a href="../../jzm/2612.0001v2/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/verification">Pesin logs</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/verification/check.txt">Flag checks</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/README.zh.md" lang="zh-Hans">中文说明</a></div>
-    <h2>Theorems A and C</h2>
-    <p>The setting is a smooth submersion between compact connected Riemannian manifolds with an equivariant continuous section. A positive base exponent must exceed all vertical exponents along the graph. The base probability is ergodic and absolutely continuous.</p>
-    <p><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/PesinBridge/TheoremA.lean#L40">Theorem A</a> relates zero entropy loss to saturation of almost every fast leaf. Positive loss gives a strict dimension gain. <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/PesinBridge/TheoremC.lean#L64">Theorem C</a> controls the oscillation exponents using a selected vertical rate. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/PesinBridge/ExampleGraphs.lean">two-graph example</a> shows how equal vertical spectra can yield different oscillation exponents.</p>
-    <h2>What B and D still require</h2>
-    <p><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/TheoremB.lean#L317">Theorem B</a> assumes geometric flags and projection comparisons. The exact form also uses local dimension identities for both spaces. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/PesinBridge/DCenter.lean#L68">center graph argument for D</a> needs a typical patch, fiber charts and slope comparisons. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/CenterJoint.lean">exact dimension formula</a> concerns the lifted measure. The Hausdorff dimension of the whole graph is a separate question.</p>
-    <h2>Reproducing the checks</h2>
-    <p>Keep the two extensions in the same checkout at <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87">8c8a9c7</a>. Build <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/README.md#build-and-verification">PesinBridge</a> first, then follow the <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/README.md#reproduction">flag comparison instructions</a> with their pinned Ledrappier–Young sources. The logs record separate local audits and kernel replays for 335 and 10 modules, respectively. Root CI covers the core library only.</p>
+    <p class="version-meta">Partial Lean formalization · Lean 4.36.0 · Code snapshot from 29 Dec 2026</p>
+    <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 4dc9a0b</a><a href="../../jzm/2612.0001v2/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremBPointwise.lean#L37">Theorem B</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremDPerturbation.lean#L88">Theorem D</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/verification/all.txt">Joint audit</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/Pointwise.zh.md" lang="zh-Hans">相对维数</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/Perturbation.zh.md" lang="zh-Hans">中心图像</a></div>
+    <h2 id="theorem-b">Relative dimension in Theorem B</h2>
+    <p>Let π be a C¹ submersion intertwining two diffeomorphisms of compact Riemannian manifolds with locally Hölder derivatives. Let ν be an ergodic probability upstairs and μ its projection. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremBGeneral.lean#L59">proof of Theorem B</a> now constructs the two entropy flags used to compare these measures.</p>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremBPointwise.lean#L37">pointwise estimate</a> compares the masses of balls of the same radius. Write Δ<sub>y</sub>(r) = [log ν(B(y,r)) − log μ(B(πy,r))] / log r. Let G be the sum of the forward and backward dimension gains, and let m be the multiplicity of zero in the vertical Lyapunov spectrum. For ν-almost every y, as r tends to zero,</p>
+    <p><strong>G ≤ lim inf Δ<sub>y</sub>(r) ≤ lim sup Δ<sub>y</sub>(r) ≤ G + m.</strong></p>
+    <p>When m = 0, the difference converges to G even if the base has zero exponents. In this case ν is exact dimensional if and only if μ is, and their dimensions differ by G.</p>
+    <h2 id="theorem-d">The center graph in Theorem D</h2>
+    <p>For small perturbations of a linear model on a three-dimensional flat quotient, the <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremDPerturbation.lean#L88">construction</a> gives three invariant lines and continuous families of strong stable and strong unstable arcs. The sign of the center exponent determines which family enters the <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremDAngle.lean#L66">angular oscillation estimate</a>.</p>
+    <p>The proof still requires <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremBBridge/VerticalBaseSurface.lean#L169">local immersed surfaces</a> swept out by the relevant strong arcs and carrying regular center curves. Constructing these surfaces in general and realizing the prescribed quotient and projective bundle on the torus remain open in Lean.</p>
+    <h2 id="invariant-sections">Invariant sections in Theorems A and C</h2>
+    <p>For a continuous equivariant section of a smooth submersion between compact connected Riemannian manifolds, assume that the base measure is ergodic and absolutely continuous, and that a positive base exponent exceeds every vertical exponent along the graph. In this setting <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/pesin/PesinBridge/TheoremA.lean#L40">Theorem A</a> characterizes zero entropy loss by saturation of almost every fast unstable leaf. Positive loss gives a strict dimension gain. <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/pesin/PesinBridge/TheoremC.lean#L64">Theorem C</a> bounds the oscillation exponents.</p>
+    <h2>Verification</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/verification/all.txt">joint audit</a> checked 4,654 declarations in 361 application modules. The local kernel replay ran in two batches of <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/verification/integration.txt">333</a> and <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/verification/supplement.txt">28 modules</a>. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/README.md#reproduction">build instructions</a> specify the dependencies. GitHub Actions checks the core library separately.</p>
     <p class="caution">Developed with OpenAI Codex. The <a href="../../jzl/2612.0003v1/">v1 ZIP</a> preserves the earlier single-rate argument.</p>
-    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0003v2.bib">
+    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0003v3.bib">
       <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization, Git commit 8c8a9c7b2d47. Jiesong Zhang Lean, JZL:2612.0003v2 (2026). <a class="ref-url" href="../../jzl/2612.0003v2/">Version link</a></p>
+      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization, Git commit 4dc9a0b4356b. Jiesong Zhang Lean, JZL:2612.0003v3 (2026). <a class="ref-url" href="../../jzl/2612.0003v3/">Version link</a></p>
       <details class="bibtex">
         <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0003v2,
-  key = {JZL:2612.0003v2},
+        <pre>@misc{JZL:2612.0003v3,
+  key = {JZL:2612.0003v3},
   title = {{Hausdorff dimension of invariant graphs}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v2}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v3}},
   year = {2026},
   month = dec,
-  note = {Partial Lean formalization, Git commit 8c8a9c7b2d47}
+  note = {Partial Lean formalization, Git commit 4dc9a0b4356b}
 }</pre>
         <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
       </details>
       <span class="copy-state" role="status"></span>
     </div></section>
-    <div class="revision"><a href="../../jzl/2612.0003/">Latest version</a> · <a href="../../jzl/2612.0003v1/">v1</a> · <a href="../../jzl/2612.0003v2/">v2</a></div>
+    <div class="revision"><a href="../../jzl/2612.0003/">Latest version</a> · <a href="../../jzl/2612.0003v1/">v1</a> · <a href="../../jzl/2612.0003v2/">v2</a> · <a href="../../jzl/2612.0003v3/">v3</a></div>
   </div>
 </main>
 <footer class="wrap"><a href="../../index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>

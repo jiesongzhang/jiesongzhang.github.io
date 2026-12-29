@@ -24,7 +24,7 @@
 <main id="main" class="wrap">
   <h1>Lean projects</h1>
   <div class="intro">
-    <p>Start with the <a href="#smooth-dynamics">smooth dynamics library</a> for reusable lemmas. Each formalization links to its theorem statements, assumptions and verification records. All five snapshots use Lean 4.36.0.</p>
+    <p>The <a href="#smooth-dynamics">smooth dynamics library</a> and the <a href="#pesin-theory">Pesin theory library</a> provide reusable results. Each project links to a fixed version of the code, its mathematical assumptions and verification records. All six projects use Lean 4.36.0.</p>
     <details class="policy"><summary>How to cite the code</summary>
       <p>Use <strong>Cite</strong> to copy a reference for a specific snapshot, such as <a href="jzl/2612.0001v1/">JZL:2612.0001v1</a>. Each code snapshot points to a fixed Git commit. For the mathematical result, cite the original paper or manuscript.</p>
       <p>JZL stands for Jiesong Zhang Lean. The first four digits give the year and month. The last four count entries in this collection for that month. A version suffix such as <strong>v1</strong> identifies a specific revision.</p>
@@ -66,6 +66,35 @@
     </div></div>
       </div>
     </article>
+    <article id="pesin-theory" data-type="library" data-keywords="regularity tangency Lyapunov nonuniform hyperbolicity fast graphs stable manifolds parabola weighted charts Ledrappier Young lean4-pesin-theory Lean4 JZL:2612.0006v1" data-previous="">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0006/">JZL:2612.0006</a>
+        <span>27 Dec 2026 · v1</span>
+        Library<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0006/">Pesin theory in Lean 4</a></h2>
+        <p>Which points follow a given orbit at a prescribed exponential rate? Under explicit derivative bounds in a sequence of charts, these points form a graph that is C¹ in the interior and tangent to the fast subspace at the center.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-pesin-theory/tree/f2ae8995925e3b66c8f1324bca45a9752fb1ce2c"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · f2ae899</a><a href="https://github.com/jiesongzhang/lean4-pesin-theory/blob/f2ae8995925e3b66c8f1324bca45a9752fb1ce2c/Pesin/DerivativeCriterion.lean#L74">Graph theorem</a><a href="https://github.com/jiesongzhang/lean4-pesin-theory/blob/f2ae8995925e3b66c8f1324bca45a9752fb1ce2c/Pesin/Parabola.lean#L153">Example</a><a href="https://github.com/jiesongzhang/lean4-pesin-theory/actions/runs/52072988787">Build and audit</a><a class="toggle-cite" href="jzl/2612.0006/#cite" aria-controls="cite-JZL:2612.0006" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0006" hidden><div class="citation" data-file="JZL-2612.0006v1.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Pesin theory in Lean 4. Lean library, Git commit f2ae8995925e. Jiesong Zhang Lean, JZL:2612.0006v1 (2026). <a class="ref-url" href="jzl/2612.0006v1/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0006v1,
+  key = {JZL:2612.0006v1},
+  title = {{Pesin theory in Lean 4}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0006v1}},
+  year = {2026},
+  month = dec,
+  note = {Lean library, Git commit f2ae8995925e}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
     <article id="ledrappier-young" data-type="formalization" data-keywords="LY LedrappierYoung metric formula conditional dimensions KS entropy Lyapunov exponents PaperLib zero neutral ergodic decomposition lean4-ledrappier-young Lean4 JZL:2612.0005v2 JZL:2612.0005v1 Pesin plaques absolute continuity Ruelle strong unstable SRB partitions Hausdorff" data-previous="">
       <div class="meta">
         <a class="number" href="jzl/2612.0005/">JZL:2612.0005</a>
@@ -74,7 +103,7 @@
       </div>
       <div class="entry">
         <h2><a href="jzl/2612.0005/">The Ledrappier–Young entropy and dimension formulas</a></h2>
-        <p>Lean proves the ergodic entropy–dimension formula and relates equality in the Ruelle bound to absolute continuity on unstable leaves. The statement review explains which conclusions extend to arbitrary invariant probabilities.</p>
+        <p>For an ergodic measure with at least one positive Lyapunov exponent, the last partial entropy equals the full entropy even when zero exponents occur. The proof also relates equality in Ruelle’s inequality to absolute continuity along unstable leaves.</p>
         <div class="actions"><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/tree/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · cc4dc6f</a><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/blob/cc4dc6fc70262ff687b3811ac6d8b2c1f58d1b4a/SEMANTICS.md">Statement review</a><a href="https://github.com/jiesongzhang/lean4-ledrappier-young/actions/runs/52531726467">Build and audit</a><a class="toggle-cite" href="jzl/2612.0005/#cite" aria-controls="cite-JZL:2612.0005" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
         <div id="cite-JZL:2612.0005" hidden><div class="citation" data-file="JZL-2612.0005v2.bib">
       <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
@@ -88,6 +117,64 @@
   year = {2026},
   month = dec,
   note = {Lean formalization of entropy, dimension and unstable absolute continuity, Git commit cc4dc6fc7026}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="invariant-graphs" data-type="formalization" data-keywords="NNIP nonuniform non-fractal nonfractal invariance principle partial entropy InvariantGraphs Theorem A Theorem B Theorem C Theorem D PesinBridge JZM:2612.0001v2 Shub Wilkinson center arcs vertical neutral exponents oscillation Ledrappier Young lean4-smooth-dynamics Lean4 JZL:2612.0003v3 JZL:2612.0003v2 JZL:2612.0003v1" data-previous="JZRA:2612.0004 JZRA:2612.0004v1">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0003/">JZL:2612.0003</a>
+        <span>29 Dec 2026 · v3</span>
+        Partial formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0003/">Hausdorff dimension of invariant graphs</a></h2>
+        <p>Theorems A and C relate entropy loss to the geometry of invariant graphs. Theorem B now gives pointwise bounds on relative dimension. For Theorem D, the proof constructs both families of strong arcs and still assumes local surfaces.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 4dc9a0b</a><a href="jzm/2612.0001v2/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremBPointwise.lean#L37">Theorem B</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/TheoremDPerturbation.lean#L88">Theorem D</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/4dc9a0b4356b79fbe14ba48ec139b6337c25d989/extensions/ly-graphs/verification/all.txt">Joint audit</a><a class="toggle-cite" href="jzl/2612.0003/#cite" aria-controls="cite-JZL:2612.0003" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0003" hidden><div class="citation" data-file="JZL-2612.0003v3.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization, Git commit 4dc9a0b4356b. Jiesong Zhang Lean, JZL:2612.0003v3 (2026). <a class="ref-url" href="jzl/2612.0003v3/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0003v3,
+  key = {JZL:2612.0003v3},
+  title = {{Hausdorff dimension of invariant graphs}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v3}},
+  year = {2026},
+  month = dec,
+  note = {Partial Lean formalization, Git commit 4dc9a0b4356b}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></div>
+      </div>
+    </article>
+    <article id="anosov-mixing" data-type="formalization" data-keywords="Anosov topological transitivity one-sided stable spectrum nilpotent Lie algebra JZM:2612.0003v1 shadowing closing conservative local product structure measured slides lean4-anosov-transitivity Lean4 JZL:2612.0004v2 JZL:2612.0004v1" data-previous="">
+      <div class="meta">
+        <a class="number" href="jzl/2612.0004/">JZL:2612.0004</a>
+        <span>29 Dec 2026 · v2</span>
+        Partial formalization<div class="toolchain">Lean 4.36.0</div>
+      </div>
+      <div class="entry">
+        <h2><a href="jzl/2612.0004/">Mixing and rigidity under subexponential distortion</a></h2>
+        <p>Block charts give shadowing, quantitative closing and local product structure. The general mixing argument still needs estimates for holonomy and leaf measures. A separate proof treats the conservative case.</p>
+        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/tree/cee7b2a5fee37ac3e496d5af3a619c00adb5ec89"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · cee7b2a</a><a href="jzm/2612.0003v1/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/cee7b2a5fee37ac3e496d5af3a619c00adb5ec89/OneSided/BlockMixing.lean#L64">Mixing criterion</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/actions/runs/52490390965">Build and audit</a><a class="toggle-cite" href="jzl/2612.0004/#cite" aria-controls="cite-JZL:2612.0004" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
+        <div id="cite-JZL:2612.0004" hidden><div class="citation" data-file="JZL-2612.0004v2.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Mixing and rigidity under subexponential distortion. Partial Lean formalization, Git commit cee7b2a5fee3. Jiesong Zhang Lean, JZL:2612.0004v2 (2026). <a class="ref-url" href="jzl/2612.0004v2/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0004v2,
+  key = {JZL:2612.0004v2},
+  title = {{Mixing and rigidity under subexponential distortion}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0004v2}},
+  year = {2026},
+  month = dec,
+  note = {Partial Lean formalization, Git commit cee7b2a5fee3}
 }</pre>
         <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
       </details>
@@ -117,64 +204,6 @@
   year = {2026},
   month = dec,
   note = {Lean formalization, Git commit 0f797b2ce79a}
-}</pre>
-        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
-      </details>
-      <span class="copy-state" role="status"></span>
-    </div></div>
-      </div>
-    </article>
-    <article id="invariant-graphs" data-type="formalization" data-keywords="NNIP nonuniform non-fractal nonfractal invariance principle partial entropy InvariantGraphs Theorem A Theorem B Theorem C Theorem D PesinBridge JZM:2612.0001v2 lean4-smooth-dynamics Lean4 JZL:2612.0003v2 JZL:2612.0003v1" data-previous="JZRA:2612.0004 JZRA:2612.0004v1">
-      <div class="meta">
-        <a class="number" href="jzl/2612.0003/">JZL:2612.0003</a>
-        <span>23 Dec 2026 · v2</span>
-        Partial formalization<div class="toolchain">Lean 4.36.0</div>
-      </div>
-      <div class="entry">
-        <h2><a href="jzl/2612.0003/">Hausdorff dimension of invariant graphs</a></h2>
-        <p>Theorems A and C cover fast-leaf saturation, dimension gain and oscillation for invariant graphs on connected manifolds. The results for B and D require additional geometric hypotheses.</p>
-        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 8c8a9c7</a><a href="jzm/2612.0001v2/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/pesin/verification">Pesin logs</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/8c8a9c7b2d473d8757156da2dd1783ff8fc22b87/extensions/ly-graphs/verification/check.txt">Flag checks</a><a class="toggle-cite" href="jzl/2612.0003/#cite" aria-controls="cite-JZL:2612.0003" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
-        <div id="cite-JZL:2612.0003" hidden><div class="citation" data-file="JZL-2612.0003v2.bib">
-      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Hausdorff dimension of invariant graphs. Partial Lean formalization, Git commit 8c8a9c7b2d47. Jiesong Zhang Lean, JZL:2612.0003v2 (2026). <a class="ref-url" href="jzl/2612.0003v2/">Version link</a></p>
-      <details class="bibtex">
-        <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0003v2,
-  key = {JZL:2612.0003v2},
-  title = {{Hausdorff dimension of invariant graphs}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v2}},
-  year = {2026},
-  month = dec,
-  note = {Partial Lean formalization, Git commit 8c8a9c7b2d47}
-}</pre>
-        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
-      </details>
-      <span class="copy-state" role="status"></span>
-    </div></div>
-      </div>
-    </article>
-    <article id="anosov-mixing" data-type="formalization" data-keywords="Anosov topological transitivity one-sided stable spectrum nilpotent Lie algebra lean4-anosov-transitivity JZL:2612.0004v1 JZM:2612.0003v1" data-previous="">
-      <div class="meta">
-        <a class="number" href="jzl/2612.0004/">JZL:2612.0004</a>
-        <span>27 Dec 2026 · v1</span>
-        Partial formalization<div class="toolchain">Lean 4.36.0</div>
-      </div>
-      <div class="entry">
-        <h2><a href="jzl/2612.0004/">Mixing and rigidity under subexponential distortion</a></h2>
-        <p>Lean proves mixing from the distortion limit and explicit leaf geometry. It also verifies steps in the polynomial product estimate and the proof that the model Lie algebra is abelian.</p>
-        <div class="actions"><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/tree/4de9d8162afdd1616d2e226c622e1b202b0dbaa5"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 4de9d81</a><a href="jzm/2612.0003v1/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/actions/runs/52069995022">Build and audit</a><a class="toggle-cite" href="jzl/2612.0004/#cite" aria-controls="cite-JZL:2612.0004" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 6H6a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7H3M21 6h-3a3 3 0 0 0-3 3v5a4 4 0 0 0 4 4h2v-7h-6"/></svg>Cite</a></div>
-        <div id="cite-JZL:2612.0004" hidden><div class="citation" data-file="JZL-2612.0004v1.bib">
-      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
-      <p class="prose">Mixing and rigidity under subexponential distortion. Partial Lean formalization, Git commit 4de9d8162afd. Jiesong Zhang Lean, JZL:2612.0004v1 (2026). <a class="ref-url" href="jzl/2612.0004v1/">Version link</a></p>
-      <details class="bibtex">
-        <summary>BibTeX</summary>
-        <pre>@misc{JZL:2612.0004v1,
-  key = {JZL:2612.0004v1},
-  title = {{Mixing and rigidity under subexponential distortion}},
-  howpublished = {Jiesong Zhang Lean, {JZL:2612.0004v1}},
-  year = {2026},
-  month = dec,
-  note = {Partial Lean formalization, Git commit 4de9d8162afd}
 }</pre>
         <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
       </details>
