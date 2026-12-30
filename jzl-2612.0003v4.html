@@ -1,0 +1,77 @@
+---
+layout: null
+permalink: /jzl/2612.0003v4/
+---
+{% raw %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JZL:2612.0003v4 · Hausdorff dimension of invariant graphs</title>
+  <meta name="description" content="Lean proofs of Theorems A–D of the nonuniform non-fractal invariance principle, with a stronger dimension bound under projection, center graphs on the three-torus and two Fourier examples.">
+  <link rel="icon" type="image/webp" href="../../calf.webp">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../citations.js" defer></script>
+  <link rel="canonical" href="../../jzl/2612.0003v4/">
+</head>
+<body class="archive lean detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a href="../../index.html" class="brand mascot" aria-label="Jiesong Zhang, home"><img width="1280" height="1280" src="../../calf.webp" alt=""></a>
+  <nav aria-label="Main"><a href="../../index.html">Home</a><a href="../../papers.html">Papers</a><a href="../../archive.html">Manuscripts</a><a href="../../lean.html" aria-current="location">Lean</a></nav>
+  <div class="profiles">
+    <a href="https://github.com/jiesongzhang" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.54 21.84c.56.1.77-.24.77-.54v-2.14c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.25-5.13-5.55 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.98 0 0 .95-.3 3.09 1.15a10.77 10.77 0 0 1 5.63 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.26-5.14 5.54.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <a href="https://orcid.org/0009-0008-6402-9052" aria-label="ORCID"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><g stroke="white"><path d="M7.4 9.2v8.1M10.9 9.2v8.1h2.8a4.05 4.05 0 0 0 0-8.1z"/><circle cx="7.4" cy="6.6" r=".32"/></g></svg><span>ORCID</span></a>
+  </div>
+  <span class="mascot duck" aria-hidden="true"><img width="1067" height="1067" src="../../duck.webp" alt=""></span>
+</header>
+<main class="wrap" id="main">
+  <div class="reading">
+    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0003v4</span></div>
+    <h1>Hausdorff dimension of invariant graphs</h1>
+    <p class="version-meta">Lean formalization of Theorems A–D · Lean 4.36.0 · Record dated 30 Dec 2026</p>
+    <div class="actions"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/tree/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 5080b9e</a><a href="../../jzm/2612.0001v3/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBPointwise.lean#L37">Theorem B</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremDArcLength.lean#L32">Theorem D</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/verification/all.txt">Joint audit</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/Pointwise.zh.md" lang="zh-Hans">相对维数</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/CenterGraphs.zh.md" lang="zh-Hans">中心图像</a><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/Examples.zh.md" lang="zh-Hans">傅里叶例子</a></div>
+    <p>This record pairs the <a href="../../jzm/2612.0001v3/#lean">third version of the nonuniform non-fractal invariance principle</a> with the Lean statements it uses. The comparison covers the four main theorems and selected consequences. Appendix B of the paper gives the correspondence and distinguishes the stronger estimates.</p>
+    <h2 id="invariant-sections">Invariant sections in Theorems A and C</h2>
+    <p>Let a continuous invariant section of a smooth submersion with positive-dimensional fibers lie over an ergodic, absolutely continuous probability. The base and total spaces are compact connected Riemannian manifolds. The two diffeomorphisms have Hölder derivatives. Fix a positive base exponent a above the largest vertical exponent b along the graph. A common cut just below a includes the exponent a in both fast flags.</p>
+    <p><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/pesin/PesinBridge/TheoremA.lean#L40">Theorem A</a> shows that partial entropy loss vanishes exactly when the section maps the whole fast leaf through almost every point onto its lift. In this case the restriction is a diffeomorphism. Positive loss gives a strict dimension gain. In this case <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/pesin/PesinBridge/TheoremC.lean#L64">Theorem C</a> controls oscillation in intrinsic fast-leaf balls using either zero or a positive vertical exponent. A pointwise power bound with exponent greater than b/a on a set of positive measure forces saturation.</p>
+    <h2 id="theorem-b">Relative dimension in Theorem B</h2>
+    <p>For an ergodic probability ν and its projection μ under a C¹ submersion π intertwining two diffeomorphisms with Hölder derivatives on compact Riemannian manifolds, <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBGeneral.lean#L59">Theorem B</a> compares the dimensions in both time directions. The proof constructs the entropy flags. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBSum.lean#L36">stronger lower bound</a> adds the forward and backward gains, even when zero exponents occur.</p>
+    <p>Write G for that sum and m for the multiplicity of zero in the vertical Lyapunov spectrum. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBPointwise.lean#L37">pointwise estimate</a> compares balls of the same radius. For Δ<sub>y</sub>(r) = [log ν(B(y,r)) − log μ(B(πy,r))] / log r, at ν-almost every y as r decreases to zero,</p>
+    <p><strong>G ≤ lim inf Δ<sub>y</sub>(r) ≤ lim sup Δ<sub>y</sub>(r) ≤ G + m.</strong></p>
+    <p>When m = 0, the difference converges to G even if the base has zero exponents. Then ν is exact dimensional if and only if μ is, and their dimensions differ by G. The code also proves <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/ConditionalTransport.lean#L34">conditional invariance</a> and its <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/MeasurableSection.lean#L42">measurable section corollary</a> from Section 4.</p>
+    <h2 id="theorem-d">Center graphs on the three-torus</h2>
+    <p>For any hyperbolic automorphism of the two-torus, <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremDArcLength.lean#L32">Theorem D</a> gives a uniform C¹ neighborhood of its product with the identity on the circle. For each C² diffeomorphism in that neighborhood, the proof <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBBridge/CUFinal.lean#L36">constructs the splitting, center circles and strong arcs</a>. It supplies the local surfaces used in the proof and realizes the center graph in the compact projective tangent bundle.</p>
+    <p>Suppose an ergodic, absolutely continuous probability has nonzero center exponent of absolute value c. For a positive center exponent take a to be the unstable exponent and use strong unstable arcs. For a negative center exponent use the inverse map and strong stable arcs, with a the absolute value of the stable exponent. Then 0 &lt; 2c &lt; a. The angular oscillation exponent along these arcs is 1 − c/a almost everywhere.</p>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremDLocal.lean#L32">local estimates</a> give Hausdorff dimension strictly above three over every set of positive mass, and lower box dimension at least 3 + c/a over every open set of positive mass. If the second derivative is Hölder, the lifted probability is exact dimensional with dimension</p>
+    <p><strong>3 + (1/(a − c) − 1/a)(a − h<sub>∗</sub>) ≤ 3 + c/a.</strong></p>
+    <p>Here h<sub>∗</sub> is the fast entropy of the projectivized derivative in the selected time direction at any cut between a − c and a. Determining the Hausdorff dimension of the entire graph is a separate problem.</p>
+    <h2 id="fourier">Two examples from Section 6</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/FourierExamples.lean#L94">two skew products</a> have the same vertical rates log c₁ and log c₂, where 1 &lt; c₁ &lt; c₂ &lt; λ and λ is the expanding eigenvalue. Graph i has oscillation exponent θᵢ = log cᵢ / log λ at every point and box dimension 3 − θᵢ. A <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/FourierDensity.lean#L24">uniform concentration estimate</a> gives <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/FourierSeparation.lean#L47">strict separation</a> when c₁ is fixed and c₂ is sufficiently close to λ from below. The Hausdorff dimension of the entire second graph is then strictly below that of the first graph restricted to any set of positive Haar measure. For the <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/TheoremBBridge/ExampleSharpEntropy.lean#L35">cat map</a> an additional formula gives the exact dimension of the lifted Haar measure in terms of fast entropy.</p>
+    <h2 id="verification">Verification</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/verification/all.txt">joint audit</a> checked 7,000 declarations across 560 application modules, including definitions and generated declarations. It allows only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/verification/replay.txt">kernel replay record</a> covers all 560 modules and a separate check of 916 dependency modules outside mathlib. The counts exclude mathlib itself.</p>
+    <p class="proof-source"><a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/verification/application.sha256">Source checksums</a> · <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/README.md#reproduction">Build instructions</a> · <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/5080b9e23d739018bbe451c74a7f89bbda9f701e/extensions/ly-graphs/test/All.lean">Declaration audit</a></p>
+    <p class="caution">Developed with OpenAI Codex. The <a href="../../jzl/2612.0003v1/">v1 ZIP</a> preserves the earlier single-rate argument.</p>
+    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0003v4.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Hausdorff dimension of invariant graphs. Lean formalization of Theorems A–D, Git commit 5080b9e23d73. Jiesong Zhang Lean, JZL:2612.0003v4 (2026). <a class="ref-url" href="../../jzl/2612.0003v4/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0003v4,
+  key = {JZL:2612.0003v4},
+  title = {{Hausdorff dimension of invariant graphs}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0003v4}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization of Theorems A–D, Git commit 5080b9e23d73}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></section>
+    <div class="revision"><a href="../../jzl/2612.0003/">Latest version</a> · <a href="../../jzl/2612.0003v1/">v1</a> · <a href="../../jzl/2612.0003v2/">v2</a> · <a href="../../jzl/2612.0003v3/">v3</a> · <a href="../../jzl/2612.0003v4/">v4</a></div>
+  </div>
+</main>
+<footer class="wrap"><a href="../../index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>
+</body>
+</html>{% endraw %}
