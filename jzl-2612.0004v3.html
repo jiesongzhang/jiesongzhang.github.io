@@ -1,0 +1,69 @@
+---
+layout: null
+permalink: /jzl/2612.0004v3/
+---
+{% raw %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JZL:2612.0004v3 · Anosov classification under subexponential distortion</title>
+  <meta name="description" content="A complete Lean 4 proof of Theorem A on topological mixing and classification for Anosov diffeomorphisms with subexponential stable distortion.">
+  <link rel="icon" type="image/webp" href="../../calf.webp">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../citations.js" defer></script>
+  <link rel="canonical" href="../../jzl/2612.0004v3/">
+</head>
+<body class="archive lean detail">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a href="../../index.html" class="brand mascot" aria-label="Jiesong Zhang, home"><img width="1280" height="1280" src="../../calf.webp" alt=""></a>
+  <nav aria-label="Main"><a href="../../index.html">Home</a><a href="../../papers.html">Papers</a><a href="../../archive.html">Manuscripts</a><a href="../../lean.html" aria-current="location">Lean</a></nav>
+  <div class="profiles">
+    <a href="https://github.com/jiesongzhang" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.54 21.84c.56.1.77-.24.77-.54v-2.14c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.72-1.5-2.5-.28-5.13-1.25-5.13-5.55 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-2.98 0 0 .95-.3 3.09 1.15a10.77 10.77 0 0 1 5.63 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.69.12 2.98.72.79 1.15 1.8 1.15 3.03 0 4.31-2.63 5.26-5.14 5.54.4.35.77 1.04.77 2.1v3.11c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
+    <a href="https://orcid.org/0009-0008-6402-9052" aria-label="ORCID"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" stroke="none"/><g stroke="white"><path d="M7.4 9.2v8.1M10.9 9.2v8.1h2.8a4.05 4.05 0 0 0 0-8.1z"/><circle cx="7.4" cy="6.6" r=".32"/></g></svg><span>ORCID</span></a>
+  </div>
+  <span class="mascot duck" aria-hidden="true"><img width="1067" height="1067" src="../../duck.webp" alt=""></span>
+</header>
+<main class="wrap" id="main">
+  <div class="reading">
+    <div class="record-id"><a href="../../lean.html">Lean projects</a> / <span class="number">JZL:2612.0004v3</span></div>
+    <h1>Anosov classification under subexponential distortion</h1>
+    <p class="version-meta">Lean formalization of Theorem A · Lean 4.36.0 · Code snapshot from 31 Dec 2026</p>
+    <div class="actions"><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/tree/48e650945f59efcea0a3bea748367ab76e78f4f0"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m7 6-5.5 6L7 18M17 6l5.5 6-5.5 6M14 3l-4 18"/></svg>GitHub · 48e6509</a><a href="../../jzm/2612.0003/">Manuscript</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ManifoldStatement.lean#L28">Statement</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ManifoldClassification.lean#L22">Proof</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/verification.txt">Verification</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/actions/runs/52884660961">GitHub Actions</a><a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/ProofMap.zh.md" lang="zh-Hans">中文证明指南</a></div>
+    <h2 id="theorem-a">Theorem A</h2>
+    <p>Let <i>f</i> be a C² Anosov diffeomorphism of a closed connected Riemannian manifold with stable dimension at least two. Assume that the maximal quasiconformal distortion of the stable derivative grows subexponentially, as in <a href="../../JZM-2612.0003v1.pdf#page=1">condition (1.1)</a>. There is no extra hypothesis on the unstable bundle.</p>
+    <p>Then <i>f</i> is topologically mixing and topologically conjugate to a hyperbolic affine map on a finite quotient of a torus. The finite group acts freely by affine transformations. The contracting eigenvalues of the torus lift all have the same modulus.</p>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ManifoldStatement.lean#L28">statement in Mathlib notation</a> describes a finite covering <i>p</i> from a torus of the same dimension. Its fibres are precisely the group orbits. For a hyperbolic integral matrix <i>B</i>, the induced torus map satisfies <i>p</i> ∘ <i>T</i><sub>B</sub> = <i>f</i> ∘ <i>p</i>. This gives the <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/CheckTheoremA.lean#L23">conjugacy for the original map</a>.</p>
+    <h2 id="mixing">From distortion to mixing</h2>
+    <p id="geometry">The proof constructs <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/LocalAddition.lean">local coordinates</a> and estimates how far a stable disk moves under <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ManuscriptGeometry.lean">transport along an unstable path</a>. For each ε &gt; 0, the transported diameter is bounded by a constant times (1 + <i>L</i>)<sup>ε</sup>, where <i>L</i> is the path length. The <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ContinuousDynamics.lean#L95">dynamical argument</a> proves mixing and polynomial growth of the fundamental group independently of Gromov’s theorem.</p>
+    <h2 id="classification">From polynomial growth to the torus</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/GromovGrowth.lean#L33">growth argument</a> uses <a href="https://github.com/Aaron1011/gromov/tree/8db79f13cf211b570e3116301d91379fbc01cf3e">Aaron Hill’s Lean proof of Gromov’s theorem</a> to obtain a nilpotent subgroup of finite index. The construction of a <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/MalcevRep.lean">discrete representation</a> and the <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/VectorModelClassification.lean">spectral comparison</a> lead to the affine model. After classification, the <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ExactDegree.lean#L44">growth degree</a> is exactly the manifold dimension.</p>
+    <p>A <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/CheckJordanIntegration.lean#L22">four-dimensional torus example</a> has stable distortion growing quadratically. It satisfies (1.1) even though the distortion is unbounded.</p>
+    <h2 id="verification">Verification</h2>
+    <p>The Lean proof of <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/OneSided/ClosedClassification.lean#L50">Theorem A</a> is complete under the manuscript’s hypotheses. Some intermediate steps use alternative proofs. The <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/verification/boundary.log">axiom audit</a> found only <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/verification/kernel.log">local kernel replay</a> covered 773 modules beyond Mathlib and its dependencies, including 9,284 theorem entries counting generated declarations.</p>
+    <p>See the <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/README.md">build instructions</a> and <a href="https://github.com/jiesongzhang/lean4-anosov-transitivity/blob/48e650945f59efcea0a3bea748367ab76e78f4f0/compat/README.md">Gromov compatibility notes</a>. After building, run <code>lake env bash replay.sh --main</code> for the main statements or <code>lake env bash replay.sh</code> for all checks.</p>
+    <p class="caution">Developed with OpenAI Codex.</p>
+    <section id="cite" aria-label="Citation"><div class="citation" data-file="JZL-2612.0004v3.bib">
+      <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
+      <p class="prose">Anosov classification under subexponential distortion. Lean formalization of Theorem A, Git commit 48e650945f59. Jiesong Zhang Lean, JZL:2612.0004v3 (2026). <a class="ref-url" href="../../jzl/2612.0004v3/">Version link</a></p>
+      <details class="bibtex">
+        <summary>BibTeX</summary>
+        <pre>@misc{JZL:2612.0004v3,
+  key = {JZL:2612.0004v3},
+  title = {{Anosov classification under subexponential distortion}},
+  howpublished = {Jiesong Zhang Lean, {JZL:2612.0004v3}},
+  year = {2026},
+  month = dec,
+  note = {Lean formalization of Theorem A, Git commit 48e650945f59}
+}</pre>
+        <div class="cite-controls"><button type="button" data-copy="bib" hidden>Copy BibTeX</button><a class="bib-download" hidden>Download .bib</a></div>
+      </details>
+      <span class="copy-state" role="status"></span>
+    </div></section>
+    <div class="revision"><a href="../../jzl/2612.0004/">Latest version</a> · <a href="../../jzl/2612.0004v1/">v1</a> · <a href="../../jzl/2612.0004v2/">v2</a> · <a href="../../jzl/2612.0004v3/">v3</a></div>
+  </div>
+</main>
+<footer class="wrap"><a href="../../index.html">Jiesong Zhang</a><a href="mailto:jiesongz@kth.se">jiesongz@kth.se</a></footer>
+</body>
+</html>{% endraw %}
