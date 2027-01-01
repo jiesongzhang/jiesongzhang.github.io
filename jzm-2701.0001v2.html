@@ -31,7 +31,7 @@ permalink: /jzm/2701.0001v2/
     <div class="record-id"><a href="../../archive.html">Manuscripts</a> / <span class="number">JZM:2701.0001v2</span></div>
     <h1>Rank-one factors and global rigidity of Anosov actions</h1>
     <p class="version-meta">AI-assisted manuscript · Revised 1 Jan 2027</p>
-    <dl class="proof-status" aria-label="Status of this version"><div><dt>My understanding</dt><dd><span class="progress-mark unstated"><span aria-hidden="true">—</span>Not stated</span></dd></div><div><dt>Human verification</dt><dd><span class="progress-mark unstated"><span aria-hidden="true">—</span>Not stated</span></dd></div><div><dt>Lean verification</dt><dd><span class="progress-mark not_done"><span aria-hidden="true">✗</span>Not done</span></dd></div></dl><details class="policy status-guide">
+    <dl class="proof-status" aria-label="Status of this version"><div><dt>My understanding</dt><dd><span class="progress-mark unstated"><span aria-hidden="true">—</span>Not stated</span></dd></div><div><dt>Human verification</dt><dd><span class="progress-mark unstated"><span aria-hidden="true">—</span>Not stated</span></dd></div><div><dt>Lean verification</dt><dd><span class="progress-mark partial"><span aria-hidden="true">◐</span>Partial</span></dd></div></dl><details class="policy status-guide">
       <summary>What the status symbols mean</summary>
       <ul><li><span class="progress-mark complete"><span aria-hidden="true">✓</span>Complete</span></li><li><span class="progress-mark partial"><span aria-hidden="true">◐</span>Partial</span></li><li><span class="progress-mark not_done"><span aria-hidden="true">✗</span>Not done</span></li><li><span class="progress-mark unstated"><span aria-hidden="true">—</span>Not stated</span></li></ul>
       <p>Each mark refers to the version shown. A cross means the step has not been carried out. It says nothing about the truth of a result. A dash means no status has been declared.</p>
@@ -43,6 +43,10 @@ permalink: /jzm/2701.0001v2/
     <p>Allowing finite covers and finite-index subgroups, the existence of a smooth rank-one factor is locally constant in the C¹ topology. Theorem B gives a Lie algebra criterion for the maximal rank-one factors to determine the marked smooth conjugacy class. When it fails, a continuum of inequivalent volume-preserving perturbations leave all these factors unchanged.</p>
     <p>Semisimple toral models admit a product decomposition on a finite cover. Among semisimple nilmanifold models, dimension eight is the first in which uniqueness can fail.</p>
     <p class="caution">This AI-assisted manuscript explores a question I posed. I do not claim authorship. I take no responsibility for its correctness. Please cite it by title.</p>
+
+    <h2 id="lean">What Lean covers</h2>
+    <p>The <a href="https://github.com/jiesongzhang/lean4-smooth-dynamics/blob/183f373867b29bde3f430d200ebc7d0e56bb852a/RankOne.md">Lean proofs and their hypotheses</a> cover parts of Theorems A and B. They include the continuous quotient construction, the Anosov criterion given the coarse plaques, and the deformation argument given the vertical translations and a hyperbolic torus quotient.</p>
+    <p>The construction of the required plaque geometry for general marked actions and the passage from local comparisons to a global smooth conjugacy remain open in Lean. Neither main theorem has a complete formal proof.</p>
 
     <section id="cite" aria-label="Citation"><div class="citation" data-file="JZM-2701.0001v2.bib">
       <div class="cite-controls"><strong>Suggested citation</strong><button type="button" data-copy="prose" hidden>Copy citation</button></div>
